@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>devju</title>
+  <meta name="description" content="재미난 것들은 한번 만들어 보는 9년차 안드로이드 개발자 devju 입니다.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧑‍💻</text></svg>">
+  <link rel="stylesheet" href="/assets/home/style.css">
+  <script>
+    (function () {
+      var saved = localStorage.getItem('theme');
+      if (saved) document.documentElement.dataset.theme = saved;
+    })();
+  </script>
+</head>
+<body>
+  <div class="bg" aria-hidden="true"></div>
+
+  <header class="top">
+    <span class="logo">devju</span>
+    <button class="theme-toggle" type="button" aria-label="테마 변경">
+      <span class="icon-sun">☀</span><span class="icon-moon">☾</span>
+    </button>
+  </header>
+
+  <main class="hero">
+    <p class="eyebrow reveal">Android Developer · 9 years</p>
+    <h1 class="reveal">안녕하세요<br><span class="accent">devju</span> 입니다.</h1>
+
+    <div class="intro reveal">
+      <p>재미난 것들은 한번 만들어 보는 9년차 안드로이드 개발자입니다.</p>
+      <p>유지 보수하기 쉬운 설계에 대해 고민하며, 생산성 향상을 위해 항상 노력합니다.</p>
+      <blockquote>
+        코드를 남이 이해하기 어렵게 짜는 건 쉽습니다.<br>
+        하지만, 남이 이해하기 쉽게 짜는 건 어렵습니다.
+      </blockquote>
+      <p>매일 공부한 내용을 기록하는 <a href="https://github.com/sieunju/TIL" target="_blank" rel="noopener">TIL</a>을 실천하며, 오늘보다 내일이 더 나은 개발자가 되고자 노력합니다.</p>
+    </div>
+
+    <nav class="links reveal">
+      <a class="btn primary" href="https://github.com/sieunju" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://github.com/sieunju/TIL" target="_blank" rel="noopener">TIL</a>
+    </nav>
+  </main>
+
+  <footer class="foot">© <span id="year"></span> devju</footer>
+
+  <script src="/assets/home/main.js"></script>
+</body>
+</html>
