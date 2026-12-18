@@ -4,6 +4,10 @@
 
 바닐라 HTML/CSS/JS로 만든 정적 페이지입니다.
 
+## 코드 스타일
+
+[코드 스타일과 설계 방식](docs/code-style.md)
+
 ## prompt
 
 Claude Code 스택별 규칙 마크다운 — https://sieunju.github.io/prompt/
