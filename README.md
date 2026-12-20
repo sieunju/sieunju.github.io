@@ -14,6 +14,7 @@ Claude Code 스택별 규칙 마크다운 — https://sieunju.github.io/prompt/
 
 | 파일 | URL |
 |---|---|
+| `prompt/kuka.md` | https://sieunju.github.io/prompt/kuka.md |
 | `prompt/android.md` | https://sieunju.github.io/prompt/android.md |
 | `prompt/spring.md` | https://sieunju.github.io/prompt/spring.md |
 | `prompt/web.md` | https://sieunju.github.io/prompt/web.md |
